@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saravanan-saro2009.github.io/sarom/sitemap.xml
